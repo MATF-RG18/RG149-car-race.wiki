@@ -7,3 +7,6 @@ sto nikako ne daje realistican izgled igrici.
 Prikaz problema:
 
 ![alt](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/problemSaPreprekama.gif)
+
+
+Naredno sto moram da uradim jeste popravka prepreka.
