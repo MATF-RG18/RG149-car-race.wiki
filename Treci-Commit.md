@@ -10,3 +10,10 @@ GIF na kojem se vidi da su prepreke realisticne:
 GIF na kojem se vidi da je kolizija odradjena
 (treba imati na umu da je to prva verzija kolizije pa je zbog toga lopta malo uletela u prepreku):
 ![alt](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/kolizija.gif)
+
+
+Treba jos napraviti:
+- Da se generisu novcici
+- Da se ispise score
+- Okolinu
+- Ostalo
