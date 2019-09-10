@@ -1,4 +1,4 @@
-Uspeo sam da resim problem sa preprekama. Resenje problema je lezalo u tome
+![](https://github.com/MATF-RG18/RG149-car-race/tree/master/gifovi/uspesne_prepreke.gif)Uspeo sam da resim problem sa preprekama. Resenje problema je lezalo u tome
 da sam morao samo jednom da izgenerisem prepreke i ubacim ih u tri niza (za svaku traku po jedan niz),
 pa svaki naredni put da se cita iz nizova.
 Naredni problem koji sam odmah ustanovio kako da resim jeste kolizija.
