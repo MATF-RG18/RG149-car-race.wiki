@@ -5,5 +5,5 @@ Sad je spusten score, ubacen je veliki tunel koji izgleda kao zmijska usta, pa s
 GIF starta (kad je sve sporije):
 ![](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/kraaj.gif)
 
-GIF igrice kada se ubrza:
+GIF igrice nakon nekog vremena, kada se brzina lopte poveca:
 ![](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/kraaj1.gif)
