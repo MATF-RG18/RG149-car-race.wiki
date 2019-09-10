@@ -10,6 +10,6 @@ Treba dodati:
 3. Da se lopta kotrlja (rotira oko sebe) kako bi izgledala realisticnije
 4. da se ispisuje score
 
-![problem sa gifom](https://github.com/MATF-RG18/RG149-car-race/tree/master/gifovi/prvi.gif)
+![problem sa gifom](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/prvi.gif)
 
  
