@@ -10,6 +10,8 @@ Treba dodati:
 3. Da se lopta kotrlja (rotira oko sebe) kako bi izgledala realisticnije
 4. da se ispisuje score
 
+
+GIF koji prikazuje trenutno stanje:
 ![](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/prvi.gif)
 
 
