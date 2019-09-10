@@ -4,6 +4,9 @@ pa svaki naredni put da se cita iz nizova.
 Naredni problem koji sam odmah ustanovio kako da resim jeste kolizija.
 Kada je lopta na istoj z koordinati (+- 0.3) kao i neka od prepreka u toj traci, treba zaustaviti igru.
 
-[https://github.com/MATF-RG18/RG149-car-race/tree/master/gifovi/uspesne_prepreke.gif](https://github.com/MATF-RG18/RG149-car-race/tree/master/gifovi/uspesne_prepreke.gif)
+GIF na kojem se vidi da su prepreke realisticne:
+![alt](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/uspesne_prepreke.gif)
 
-![alt](https://github.com/MATF-RG18/RG149-car-race/tree/master/gifovi/uspesne_prepreke.gif)
+GIF na kojem se vidi da je kolizija odradjena
+(treba imati na umu da je to prva verzija kolizije pa je zbog toga lopta malo uletela u prepreku):
+![alt](https://github.com/MATF-RG18/RG149-car-race/blob/master/gifovi/kolizija.gif)
